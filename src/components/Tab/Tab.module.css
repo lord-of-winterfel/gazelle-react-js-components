@@ -1,0 +1,68 @@
+.root {
+  appearance: none;
+  border: none;
+  border-bottom: 2px solid transparent;
+  border-radius: var(--ui-radius-sm);
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--ui-spacing-xs);
+  padding: var(--ui-spacing-sm) var(--ui-spacing-md);
+  font-family: var(--ui-font-family-sans);
+  font-size: var(--ui-font-size-sm);
+  line-height: var(--ui-line-height-sm);
+  font-weight: var(--ui-font-weight-medium);
+  color: var(--ui-color-text);
+  background: transparent;
+  transition: background-color 120ms ease, color 120ms ease, border-color 120ms ease,
+    opacity 120ms ease;
+}
+
+.root:disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.inactive:hover:not(:disabled) {
+  background: var(--ui-color-border);
+  color: var(--ui-color-text);
+}
+
+.active {
+  color: var(--ui-color-primary);
+  border-bottom-color: var(--ui-color-primary);
+}
+
+.root:focus-visible {
+  outline: 2px solid var(--ui-color-focus-ring);
+  outline-offset: 2px;
+}
+
+/* Responsive: small screens (e.g. large phones) */
+@media (min-width: 480px) {
+  .root {
+    padding: var(--ui-spacing-sm) var(--ui-spacing-lg);
+    font-size: var(--ui-font-size-md);
+    line-height: var(--ui-line-height-md);
+  }
+}
+
+/* Responsive: tablets and up */
+@media (min-width: 768px) {
+  .root {
+    padding: var(--ui-spacing-md) var(--ui-spacing-xl);
+    font-size: var(--ui-font-size-md);
+    line-height: var(--ui-line-height-md);
+    font-weight: var(--ui-font-weight-semibold);
+  }
+}
+
+/* Responsive: desktop */
+@media (min-width: 1024px) {
+  .root {
+    padding: var(--ui-spacing-md) var(--ui-spacing-xl);
+    font-size: var(--ui-font-size-lg);
+    line-height: var(--ui-line-height-lg);
+  }
+}

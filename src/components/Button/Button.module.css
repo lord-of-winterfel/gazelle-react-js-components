@@ -1,0 +1,46 @@
+.root {
+  appearance: none;
+  border: 1px solid transparent;
+  border-radius: var(--ui-radius-md);
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--ui-spacing-xs);
+  padding: var(--ui-spacing-sm) var(--ui-spacing-md);
+  font-family: var(--ui-font-family-sans);
+  font-size: var(--ui-font-size-sm);
+  line-height: var(--ui-line-height-sm);
+  font-weight: var(--ui-font-weight-medium);
+  transition: background-color 120ms ease, color 120ms ease, border-color 120ms ease,
+    opacity 120ms ease;
+}
+
+.root:disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.primary {
+  background: var(--ui-color-primary);
+  color: var(--ui-color-on-primary);
+}
+
+.primary:hover:not(:disabled) {
+  background: var(--ui-color-primary-hover);
+}
+
+.secondary {
+  background: var(--ui-color-secondary);
+  color: var(--ui-color-on-secondary);
+}
+
+.secondary:hover:not(:disabled) {
+  background: var(--ui-color-secondary-hover);
+}
+
+.root:focus-visible {
+  outline: 2px solid var(--ui-color-focus-ring);
+  outline-offset: 2px;
+}
+
